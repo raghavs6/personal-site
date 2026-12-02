@@ -64,6 +64,13 @@ export const projects: {
     summary:
       "A swipe-based app for finding nearby outdoor experiences that fit your preferences and current conditions.",
   },
+  {
+    name: "JuiceFS",
+    stack: "Go · S3 · Redis · open source",
+    href: "https://github.com/juicedata/juicefs",
+    summary:
+      "Open-source contributions to a distributed file system: fixed an S3 gateway race that corrupted multipart uploads and a cleanup bug that now reclaims leftover storage at startup.",
+  },
 ];
 
 export const writing: { title: string; status: string }[] = [];
