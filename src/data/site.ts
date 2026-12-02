@@ -44,19 +44,6 @@ export const projects: {
       "A rate-limit governor for AI agent fleets: one shared API budget across agents, read live from the provider's quota headers.",
   },
   {
-    name: "gpumix",
-    stack: "Python · vLLM",
-    summary:
-      "Finds the cheapest GPU setup for your LLM traffic, including splitting prefill and decode across NVIDIA and AMD GPUs.",
-  },
-  {
-    name: "ToolScale",
-    stack: "Python · simulation",
-    href: "https://github.com/raghavs6/ToolScale",
-    summary:
-      "Research simulator testing whether live progress from agents' tools can wake sleeping inference workers before demand arrives.",
-  },
-  {
     name: "KVFlow",
     stack: "Go · gRPC · Python",
     href: "https://github.com/raghavs6/KVFlow",
@@ -76,6 +63,13 @@ export const projects: {
     href: "https://github.com/raghavs6/drift",
     summary:
       "A swipe-based app for finding nearby outdoor experiences that fit your preferences and current conditions.",
+  },
+  {
+    name: "JuiceFS",
+    stack: "Go · S3 · Redis · open source",
+    href: "https://github.com/juicedata/juicefs",
+    summary:
+      "Open-source contributions to a distributed file system: fixed an S3 gateway race that corrupted multipart uploads and a cleanup bug that now reclaims leftover storage at startup.",
   },
 ];
 
