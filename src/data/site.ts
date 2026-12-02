@@ -1,4 +1,4 @@
-export const email = "rsenthilkum6@wisc.edu";
+export const email = "raghav.senthilkumar@wisc.edu";
 
 export const links = [
   { label: "GitHub", href: "https://github.com/raghavs6" },
